@@ -1,1 +1,1 @@
-# #** Cryptocurrency Auction Management System**
+Cryptocurrency Auction Management System
